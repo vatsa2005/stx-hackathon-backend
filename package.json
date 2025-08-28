@@ -1,0 +1,19 @@
+{
+  "name": "food-trace-api",
+  "version": "1.0.0",
+  "description": "REST API for interacting with the food-trace Clarity contract on Stacks blockchain",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@stacks/network": "^6.17.0",
+    "@stacks/transactions": "^6.17.0",
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2",
+    "bip39": "^3.0.4",
+    "hdkey": "^1.1.1",
+    "elliptic": "^6.5.4",
+    "node-fetch": "^2.6.7"
+  }
+}
